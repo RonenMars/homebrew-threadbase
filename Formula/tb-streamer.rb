@@ -2,25 +2,25 @@ class TbStreamer < Formula
   desc "PTY session management, WebSocket streaming, and REST API for Claude Code"
   homepage "https://github.com/RonenMars/threadbase-streamer"
   license "MIT"
-  version "1.177.2"
+  version "1.177.3"
 
   depends_on "node@22"
 
   on_macos do
     on_arm do
-      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.2/threadbase-streamer-1.177.2-darwin-arm64.tgz"
-      sha256 "89ca8e48db757c8d3de7a99d7986cd0bb7534fd052f7f1f5689f837a6ee78b2f"
+      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.3/threadbase-streamer-1.177.3-darwin-arm64.tgz"
+      sha256 "b32cfd336e55523e2970884c721dc5a828abfeb767aada17899b5305f6626b7a"
     end
     on_intel do
-      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.2/threadbase-streamer-1.177.2-darwin-x64.tgz"
-      sha256 "4447d506c0ade76f7aadc050b1237b8a228b7ee1b955c001cbf0c404fa19a96e"
+      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.3/threadbase-streamer-1.177.3-darwin-x64.tgz"
+      sha256 "17e5b02ab9149ccb25698c4f1dafb1586fc4406ff068a6116b51dc5101c823a1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.2/threadbase-streamer-1.177.2-linux-x64.tgz"
-      sha256 "c5ac1f680052922a8de6428e222ead6098d80ae88bb3179894d1eb3c207a322a"
+      url "https://github.com/RonenMars/threadbase-streamer/releases/download/v1.177.3/threadbase-streamer-1.177.3-linux-x64.tgz"
+      sha256 "702244baf72729454d484e74c7e3106bd6429e35352d43629561001d7df4ec31"
     end
   end
 
